@@ -14,6 +14,8 @@ services:
       SESSION_DRIVER: file
       CACHE_STORE: file
       QUEUE_CONNECTION: sync
+      JWT_SECRET: "598d648ec8757b7e502d677081b525179cf0c20e07f583a0b16ee29dfbcdb598"
+      JWT_TTL: 60
     volumes:
       - sqlite_data:/var/www/html/database/data
 
