@@ -12,6 +12,7 @@ class DatabaseSeeder extends Seeder
         $integrantes = [
            ['name' => 'Sebastian Reyes', 'email' => 'uno@cv.test', 'titulo' => 'Desarrollador Full Stack', 'formacion' => 'Ingeniería en Informática - Universidad'],
            ['name' => 'Benjamin Moya', 'email' => 'dos@cv.test', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'Ingeniería en Informática - Universidad'],
+           ['name' => 'Benjamin Osorio', 'email' => 'tres@cv.test', 'titulo' => 'Desarrollador Web', 'formacion' => 'Ingeniería en Informática - Universidad'],
         ];
 
         foreach ($integrantes as $d) {
