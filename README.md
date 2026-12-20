@@ -1,6 +1,6 @@
 # CV Digital — Plataforma de Currículum Vitae Centralizado
 
-Proyecto Final de Programación Web. Portafolio profesional de un equipo de **2 integrantes**, con API REST en Laravel autenticada mediante JWT, front-end en HTML5, CSS3 y JavaScript puro, y ejecución completa con Docker.
+Proyecto Final de Programación Web. Portafolio profesional de un equipo de **3 integrantes**, con API REST en Laravel autenticada mediante JWT, front-end en HTML5, CSS3 y JavaScript puro, y ejecución completa con Docker.
 
 ## 1. Descripción general
 
@@ -90,6 +90,7 @@ Para detener la aplicación sin perder datos: `docker compose down`. No usar `-v
 |---|---|
 | uno@cv.test | password123 |
 | dos@cv.test | password123 |
+| tres@cv.test | password123 |
 
 Son cuentas de prueba creadas por el seeder. No existe registro público.
 
