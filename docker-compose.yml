@@ -6,7 +6,7 @@ services:
     environment:
       APP_NAME: "CV Digital"
       APP_ENV: local
-      APP_KEY: "base64:9QPwTyOp+suY4TD8s/zRIv7xm9I4iQUXLGoG9KMsOVY="
+      APP_KEY: ${APP_KEY}
       APP_DEBUG: "true"
       APP_URL: http://localhost:8000
       DB_CONNECTION: sqlite
@@ -14,10 +14,13 @@ services:
       SESSION_DRIVER: file
       CACHE_STORE: file
       QUEUE_CONNECTION: sync
-      JWT_SECRET: "598d648ec8757b7e502d677081b525179cf0c20e07f583a0b16ee29dfbcdb598"
+      JWT_SECRET: ${JWT_SECRET}
       JWT_TTL: 60
     volumes:
+      - .:/var/www/html
+      - /var/www/html/vendor
       - sqlite_data:/var/www/html/database/data
 
 volumes:
   sqlite_data:
+       
