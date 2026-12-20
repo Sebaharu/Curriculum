@@ -10,9 +10,8 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $integrantes = [
-            ['name' => 'Integrante Uno',  'email' => 'uno@cv.test',  'titulo' => 'Desarrollador Full Stack'],
-            ['name' => 'Integrante Dos',  'email' => 'dos@cv.test',  'titulo' => 'Desarrollador Back-End'],
-            
+           ['name' => 'Integrante Uno', 'email' => 'uno@cv.test', 'titulo' => 'Desarrollador Full Stack', 'formacion' => 'Ingeniería en Informática - Universidad'],
+           ['name' => 'Integrante Dos', 'email' => 'dos@cv.test', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'Ingeniería en Informática - Universidad'],
         ];
 
         foreach ($integrantes as $d) {
@@ -24,6 +23,7 @@ class DatabaseSeeder extends Seeder
             $perfil = $user->perfil()->updateOrCreate([], [
                 'titulo' => $d['titulo'],
                 'descripcion' => 'Descripción profesional de ' . $d['name'],
+                'formacion' => $d['formacion'],
                 'email_contacto' => $d['email'],
             ]);
 
@@ -35,4 +35,5 @@ class DatabaseSeeder extends Seeder
             }
         }
     }
+    
 }

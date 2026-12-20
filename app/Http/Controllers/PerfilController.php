@@ -27,6 +27,7 @@ class PerfilController extends Controller
         $data = $request->validate([
             'titulo' => 'sometimes|string|max:255',
             'descripcion' => 'sometimes|nullable|string',
+            'formacion' => 'sometimes|nullable|string',
             'foto' => 'sometimes|nullable|string|max:255',
             'email_contacto' => 'sometimes|nullable|email',
             'telefono' => 'sometimes|nullable|string|max:50',

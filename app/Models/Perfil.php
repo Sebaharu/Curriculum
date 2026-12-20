@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 class Perfil extends Model
 {
     protected $table = 'perfiles';
-    protected $fillable = ['user_id','titulo','descripcion','foto','email_contacto','telefono'];
+        protected $fillable = ['user_id','titulo','descripcion','formacion','foto','email_contacto','telefono'];
 
     public function user() { return $this->belongsTo(User::class); }
     public function cursos() { return $this->hasMany(Curso::class); }

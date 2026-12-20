@@ -34,3 +34,38 @@ footer { text-align: center; padding: 24px; color: #6b7280; }
   .hero h1 { font-size: 1.8rem; }
   .topbar { justify-content: center; }
 }
+.perfil-head { text-align: center; padding: 32px 20px 8px; }
+.perfil-head .avatar { width: 140px; height: 140px; }
+.perfil-head h1 { margin: 8px 0 4px; }
+.seccion { background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.seccion h2 { margin-top: 0; color: #1d4ed8; border-bottom: 2px solid #e5e7eb; padding-bottom: 8px; }
+.item { padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+.item:last-child { border-bottom: 0; }
+.item .meta { color: #6b7280; font-size: .9rem; }
+.vacio { color: #9ca3af; font-style: italic; }
+.form-box { max-width: 380px; margin: 48px auto; background: #fff; padding: 28px;
+  border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.form-box label { display: block; margin-top: 14px; font-weight: 600; }
+.form-box input { width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #d1d5db;
+  border-radius: 8px; font-size: 1rem; }
+.form-box .btn { width: 100%; margin-top: 20px; }
+.error { color: #b91c1c; margin-top: 12px; min-height: 1.2em; }
+.admin-main { max-width: 900px; margin: 0 auto; padding: 24px 20px; }
+.admin-form { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 14px; }
+.admin-form label { display: block; font-weight: 600; font-size: .9rem; }
+.admin-form input, .admin-form textarea { width: 100%; padding: 8px; margin-top: 4px;
+  border: 1px solid #d1d5db; border-radius: 8px; font: inherit; }
+.admin-form .full { grid-column: 1 / -1; }
+.fila { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 10px 0; border-bottom: 1px solid #f0f0f0; flex-wrap: wrap; }
+.acciones { display: flex; gap: 8px; }
+.btn-sec { background: #6b7280; }
+.btn-sec:hover { background: #4b5563; }
+.btn-danger { background: #dc2626; }
+.btn-danger:hover { background: #b91c1c; }
+.btn-chico { padding: 6px 12px; font-size: .9rem; margin-top: 0; }
+#estado { position: sticky; top: 0; z-index: 5; padding: 10px 16px; border-radius: 8px;
+  margin-bottom: 16px; display: none; }
+#estado.ok { display: block; background: #dcfce7; color: #166534; }
+#estado.fallo { display: block; background: #fee2e2; color: #991b1b; }
