@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 namespace Database\Seeders;
 
 use App\Models\User;
@@ -10,9 +10,9 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $integrantes = [
-           ['name' => 'Sebastian Reyes', 'email' => 'uno@cv.test', 'titulo' => 'Desarrollador Full Stack', 'formacion' => 'Ingeniería en Informática - Universidad'],
-           ['name' => 'Benjamin Moya', 'email' => 'dos@cv.test', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'Ingeniería en Informática - Universidad'],
-           ['name' => 'Benjamin Osorio', 'email' => 'tres@cv.test', 'titulo' => 'Desarrollador Web', 'formacion' => 'Ingeniería en Informática - Universidad'],
+           ['name' => 'Sebastian Reyes', 'email' => 'uno@cv.test', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
+           ['name' => 'Benjamin Moya', 'email' => 'dos@cv.test', 'titulo' => 'Desarrollador Front-End', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
+           ['name' => 'Benjamin Osorio', 'email' => 'tres@cv.test', 'titulo' => 'Desarrollador Web', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
         ];
 
         foreach ($integrantes as $d) {
@@ -23,13 +23,13 @@ class DatabaseSeeder extends Seeder
 
             $perfil = $user->perfil()->updateOrCreate([], [
                 'titulo' => $d['titulo'],
-                'descripcion' => 'Descripción profesional de ' . $d['name'],
+                'descripcion' => 'DescripciÃ³n profesional de ' . $d['name'],
                 'formacion' => $d['formacion'],
                 'email_contacto' => $d['email'],
             ]);
 
             if ($perfil->cursos()->count() === 0) {
-                $perfil->cursos()->create(['nombre' => 'Programación Web', 'institucion' => 'Universidad']);
+                $perfil->cursos()->create(['nombre' => 'ProgramaciÃ³n Web', 'institucion' => 'Universidad']);
                 $perfil->habilidades()->create(['nombre' => 'PHP', 'nivel' => 'Intermedio']);
                 $perfil->habilidades()->create(['nombre' => 'JavaScript', 'nivel' => 'Intermedio']);
                 $perfil->proyectos()->create(['titulo' => 'CV Digital', 'descripcion' => 'Proyecto final']);
