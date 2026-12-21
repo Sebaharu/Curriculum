@@ -10,9 +10,9 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $integrantes = [
-           ['name' => 'Sebastian Reyes', 'email' => 'uno@cv.test', 'foto' => 'img/uno.jpeg', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
-           ['name' => 'Benjamin Moya', 'email' => 'dos@cv.test', 'foto' => 'img/dos.jpeg', 'titulo' => 'Desarrollador Front-End', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
-           ['name' => 'Benjamin Osorio', 'email' => 'tres@cv.test', 'foto' => 'img/tres.jpeg', 'titulo' => 'Desarrollador Web', 'formacion' => 'IngenierÃ­a en InformÃ¡tica - Universidad'],
+           ['name' => 'Sebastian Reyes', 'email' => 'uno@cv.test', 'foto' => 'img/uno.jpeg', 'titulo' => 'Desarrollador Back-End', 'formacion' => 'Ingeniería Civil en Informática'],
+['name' => 'Benjamin Moya', 'email' => 'dos@cv.test', 'foto' => 'img/dos.jpeg', 'titulo' => 'Desarrollador Front-End', 'formacion' => 'Ingeniería Civil en Informática'],
+['name' => 'Benjamin Osorio', 'email' => 'tres@cv.test', 'foto' => 'img/tres.jpeg', 'titulo' => 'Desarrollador Web', 'formacion' => 'Ingeniería Civil en Informática'],
         ];
 
         foreach ($integrantes as $d) {
