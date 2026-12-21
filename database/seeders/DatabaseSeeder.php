@@ -23,13 +23,13 @@ class DatabaseSeeder extends Seeder
 
             $perfil = $user->perfil()->updateOrCreate([], [
                 'titulo' => $d['titulo'],
-                'descripcion' => 'DescripciÃ³n profesional de ' . $d['name'],
+                'descripcion' => 'Descripción profesional de ' . $d['name'],
                 'formacion' => $d['formacion'],
                 'email_contacto' => $d['email'], 'foto' => $d['foto'],
             ]);
 
             if ($perfil->cursos()->count() === 0) {
-                $perfil->cursos()->create(['nombre' => 'ProgramaciÃ³n Web', 'institucion' => 'Universidad']);
+                $perfil->cursos()->create(['nombre' => 'Programación Web', 'institucion' => 'Universidad']);
                 $perfil->habilidades()->create(['nombre' => 'PHP', 'nivel' => 'Intermedio']);
                 $perfil->habilidades()->create(['nombre' => 'JavaScript', 'nivel' => 'Intermedio']);
                 $perfil->proyectos()->create(['titulo' => 'CV Digital', 'descripcion' => 'Proyecto final']);
